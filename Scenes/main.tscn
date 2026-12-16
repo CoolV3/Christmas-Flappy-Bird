@@ -1,0 +1,105 @@
+[gd_scene format=4 uid="uid://lc7a16oegkjc"]
+
+[ext_resource type="Script" uid="uid://cuo5y84g3dg7d" path="res://Scripts/main.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://y7n3o4qabigj" path="res://Scenes/santa.tscn" id="1_jjgbg"]
+[ext_resource type="Texture2D" uid="uid://chkgevxc40cy4" path="res://icon.svg" id="2_bo1nx"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bo1nx"]
+texture = ExtResource("2_bo1nx")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_c0ayv"]
+sources/2 = SubResource("TileSetAtlasSource_bo1nx")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qhv2d"]
+size = Vector2(3000, 64)
+
+[node name="Main" type="Node2D" unique_id=595818682]
+script = ExtResource("1_8gbba")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=275890771]
+repeat_size = Vector2(1152, 0)
+repeat_times = 3
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Parallax2D" unique_id=1729875698]
+scale = Vector2(4, 4)
+tile_map_data = PackedByteArray("AAABAAIAAgACAAcAAAABAAMAAgACAAcAAAABAAQAAgACAAcAAAACAAUAAgACAAcAAAADAAUAAgACAAcAAAAEAAUAAgACAAcAAAD7/wkAAgACAAcAAAD8/wkAAgACAAcAAAD9/wkAAgACAAcAAAD+/wkAAgACAAcAAAD//wkAAgACAAcAAAAAAAkAAgACAAcAAAABAAkAAgACAAcAAAACAAkAAgACAAcAAAADAAkAAgACAAcAAAAEAAkAAgACAAcAAAAFAAkAAgACAAcAAAAGAAkAAgACAAcAAAAHAAkAAgACAAcAAAAIAAkAAgACAAcAAAAJAAkAAgACAAcAAAAKAAkAAgACAAcAAAALAAkAAgACAAcAAAAMAAkAAgACAAcAAAANAAkAAgACAAcAAAAOAAkAAgACAAcAAAAPAAkAAgACAAcAAAAQAAkAAgACAAcAAAARAAkAAgACAAcAAAASAAkAAgACAAcAAAATAAkAAgACAAcAAAD7////AgABAAAAAAD8////AgABAAAAAAD7/wAAAgABAAAAAAD8/wAAAgABAAAAAAD9/wAAAgABAAAAAAD+/wAAAgABAAAAAAD//wAAAgABAAAAAAAAAAAAAgABAAAAAAABAAAAAgABAAAAAAACAAAAAgABAAAAAAADAAAAAgABAAAAAAAEAAAAAgABAAAAAAAFAAAAAgABAAAAAAAGAAAAAgABAAAAAAAHAAAAAgABAAAAAAAIAAAAAgABAAAAAAAJAAAAAgABAAAAAAAKAAAAAgABAAAAAAALAAAAAgABAAAAAAAMAAAAAgABAAAAAAANAAAAAgABAAAAAAAOAAAAAgABAAAAAAAPAAAAAgABAAAAAAA=")
+tile_set = SubResource("TileSet_c0ayv")
+
+[node name="Santa" parent="." unique_id=904740509 instance=ExtResource("1_jjgbg")]
+position = Vector2(3, 334)
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=664657658]
+
+[node name="Ceiling" type="CollisionShape2D" parent="Borders" unique_id=1795924739]
+position = Vector2(0, 32)
+shape = SubResource("RectangleShape2D_qhv2d")
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=1523311594]
+
+[node name="Bottom" type="CollisionShape2D" parent="Floor" unique_id=854229728]
+position = Vector2(0, 608)
+shape = SubResource("RectangleShape2D_qhv2d")
