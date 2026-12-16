@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://cg30lbqk00mgt" path="res://Scripts/player.gd" id="1_7j1t1"]
 [ext_resource type="Texture2D" uid="uid://chkgevxc40cy4" path="res://icon.svg" id="2_k21bw"]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_8gbba"]
+radius = 50.0
+
 [node name="Santa" type="Node2D" unique_id=904740509]
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=476006201]
@@ -13,6 +16,7 @@ script = ExtResource("1_7j1t1")
 texture = ExtResource("2_k21bw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1220341457]
+shape = SubResource("CircleShape2D_8gbba")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1689557316]
 offset = Vector2(300, 0)
