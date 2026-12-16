@@ -1,6 +1,6 @@
 extends Node
 
-@onready var player = $Player
+@onready var player = $Santa
 @onready var borders = $Borders
 #"onready" means "wait until the scene has loaded before looking for this node".
 #if we didn't, godot would try to find $Player before it exists and get confused

@@ -98,8 +98,6 @@ position = Vector2(3, 334)
 position = Vector2(0, 32)
 shape = SubResource("RectangleShape2D_qhv2d")
 
-[node name="Floor" type="StaticBody2D" parent="." unique_id=1523311594]
-
-[node name="Bottom" type="CollisionShape2D" parent="Floor" unique_id=854229728]
+[node name="Floor" type="CollisionShape2D" parent="Borders" unique_id=854229728]
 position = Vector2(0, 608)
 shape = SubResource("RectangleShape2D_qhv2d")
