@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx4p0r124e2v3"
-path="res://.godot/imported/ChristmasFlappyBird.png-48d2147de097a14ff5a3db2bba30893d.ctex"
+uid="uid://bf2160a70qb0e"
+path="res://.godot/imported/ChristmasFlappyBird.png-30e30eefeee82650e3df4ea379c6745b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ChristmasFlappyBird.png"
-dest_files=["res://.godot/imported/ChristmasFlappyBird.png-48d2147de097a14ff5a3db2bba30893d.ctex"]
+source_file="res://Export/ChristmasFlappyBird.png"
+dest_files=["res://.godot/imported/ChristmasFlappyBird.png-30e30eefeee82650e3df4ea379c6745b.ctex"]
 
 [params]
 

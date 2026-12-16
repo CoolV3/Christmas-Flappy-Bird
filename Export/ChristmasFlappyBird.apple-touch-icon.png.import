@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ds36cp86f1n57"
-path="res://.godot/imported/ChristmasFlappyBird.apple-touch-icon.png-e6c681fd391511ffb58cc95df535eab4.ctex"
+uid="uid://d3sgnptsxlff6"
+path="res://.godot/imported/ChristmasFlappyBird.apple-touch-icon.png-79aac6198a7e43014b0965f45ea3abf6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ChristmasFlappyBird.apple-touch-icon.png"
-dest_files=["res://.godot/imported/ChristmasFlappyBird.apple-touch-icon.png-e6c681fd391511ffb58cc95df535eab4.ctex"]
+source_file="res://Export/ChristmasFlappyBird.apple-touch-icon.png"
+dest_files=["res://.godot/imported/ChristmasFlappyBird.apple-touch-icon.png-79aac6198a7e43014b0965f45ea3abf6.ctex"]
 
 [params]
 
