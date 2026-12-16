@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://p5r4pcnmd48e"]
 
 [ext_resource type="Script" uid="uid://cqmxysxgpqs8u" path="res://Scripts/pipes.gd" id="1_7ktcp"]
-[ext_resource type="Texture2D" uid="uid://chkgevxc40cy4" path="res://icon.svg" id="1_uhra5"]
+[ext_resource type="Texture2D" uid="uid://cc6wl25gcsw1c" path="res://Bad assets/Pipes FlappySanta.png" id="2_7ktcp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qhv2d"]
 size = Vector2(64, 400)
@@ -17,8 +17,7 @@ script = ExtResource("1_7ktcp")
 position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="Toppipe" unique_id=514592430]
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("1_uhra5")
+texture = ExtResource("2_7ktcp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Toppipe" unique_id=1571938233]
 shape = SubResource("RectangleShape2D_qhv2d")
@@ -30,8 +29,7 @@ position = Vector2(0, 310)
 shape = SubResource("RectangleShape2D_qhv2d")
 
 [node name="Sprite2D" type="Sprite2D" parent="BottomPipe" unique_id=1207340083]
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("1_uhra5")
+texture = ExtResource("2_7ktcp")
 flip_v = true
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=1667664930]
